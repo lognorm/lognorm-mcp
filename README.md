@@ -1,6 +1,8 @@
 <p align="center"><a href="https://lognorm.com"><img src="assets/lockup.svg" alt="LogNorm" width="260"></a></p>
 
 # LogNorm MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lognorm-lognorm-mcp-cb3223d2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lognorm-lognorm-mcp-cb3223d2)
+
 
 **Hand your growth backlog to agents.** [LogNorm](https://lognorm.com) finds what's holding a website's growth back, ranks it, and lets AI agents such as Claude Code, Codex and Cursor do the work next to your team: fixes in your repo, posts with images, research. LogNorm re-checks every fix on the live site and measures what moved.
 
